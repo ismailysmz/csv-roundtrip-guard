@@ -1,0 +1,4 @@
+record_id,customer_code,amount,customer_name,date
+row-b,7,9007199254740992,Cagri,05/04/2026
+row-a,1234,1234.56,Ipek,04/03/2026
+row-d,000011,"30,00",Örnek,06/07/2026

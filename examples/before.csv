@@ -1,0 +1,4 @@
+record_id,customer_code,amount,customer_name,date
+row-a,001234,"1.234,56",İpek,03/04/2026
+row-b,000007,9007199254740993,Çağrı,04/05/2026
+row-c,000010,"25,00",Şule,05/06/2026
